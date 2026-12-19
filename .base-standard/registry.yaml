@@ -1,0 +1,8 @@
+schema_version: "base.resource.v1"
+standard: "base.delivery.v1"
+engine: "2.0.0"
+project: "repo-5b2f98e5a34ada8d9659"
+boundary: "project-only"
+business_routing: "preserve"
+acceptance: "explicit-recipient-only"
+required: ["project", "case", "post", "producer", "product", "recipient", "version", "delivered_at", "delivery_proof", "accepted_by", "accepted_at", "accepted_version", "acceptance_proof", "decision"]
